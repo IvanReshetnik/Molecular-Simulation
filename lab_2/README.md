@@ -20,8 +20,8 @@ conda install -c conda-forge psiresp
 ```
 - Since we work with wsl, let's install a browser and jupyter for convenience
 ``` bash
-sudo apt-get install firefox
 pip install jupyterlab
 python -m ipykernel install --user --name psiresp
 jupyter-lab
+# copy the link and paste it into google.
 ```
