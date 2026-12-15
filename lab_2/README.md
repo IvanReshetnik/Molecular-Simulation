@@ -13,8 +13,10 @@ source ~/miniconda3/etc/profile.d/conda.sh
 ```
 ``` bash
  # Setting the Environment
-conda create --name psiresp --file psiresp.txt
+conda create --name psi4.txt --file psi4.txt
 conda activate psiresp
+# install psiresp
+conda install -c conda-forge psiresp
 ```
 - Since we work with wsl, let's install a browser and jupyter for convenience
 ``` bash
