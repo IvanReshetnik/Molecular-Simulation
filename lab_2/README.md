@@ -13,7 +13,7 @@ source ~/miniconda3/etc/profile.d/conda.sh
 ```
 ``` bash
  # Setting the Environment
-conda create --name psi4 --file psi4.txt
+conda create --name psi4 --file /path/to/psi4.txt
 conda activate psi4
 # install psiresp
 conda install -c conda-forge psiresp
